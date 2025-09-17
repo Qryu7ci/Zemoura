@@ -1,0 +1,53 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+    text-align: center;
+    padding: 50px;
+}
+
+.container {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    display: inline-block;
+}
+
+h1 {
+    margin-bottom: 20px;
+}
+
+.social-links {
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.social-links a {
+    display: inline-block;
+    padding: 12px 18px;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+.social-links a i {
+    margin-right: 8px;
+}
+
+/* ألوان المواقع */
+.social-links a.instagram { background: #E1306C; }
+.social-links a.instagram:hover { background: #c2185b; }
+
+.social-links a.tiktok { background: #010101; }
+.social-links a.tiktok:hover { background: #444; }
+
+
+.social-links a.github { background: #333; }
+.social-links a.github:hover { background: #000; }
+
+.social-links a.discord { background: #5865F2; }
+.social-links a.discord:hover { background: #3b4bd8; }
